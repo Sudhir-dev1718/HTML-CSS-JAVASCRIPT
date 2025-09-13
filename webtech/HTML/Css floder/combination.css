@@ -1,0 +1,57 @@
+/* syntax for combination selector
+    
+    */ 
+    
+    /* descented selector   it  target both direct and indirect children
+
+
+    parent element
+     {
+
+     } */
+
+
+      div p
+     {
+        color: rgb(117, 7, 7);
+        background-color: cornflowerblue;
+        font-size: large;
+        text-align: center;
+        height: 20px;
+        
+     } 
+
+     /* child selector   it only target only direct children
+     parent>element
+     {
+
+     } */
+     div>h1
+     {
+        background-color: crimson;
+        color: chartreuse;  
+
+     }
+
+
+     
+     /* Adjuscent selector   it only target  direct sibling
+     parent+element
+     {
+
+     } */
+     
+     h3+p
+     {
+        color: azure;
+        background-color: rgb(86, 86, 134);
+     }
+     /* inderectly targeting sibling in  Adjuscent */
+     h3+p+p+h2{
+        color: blueviolet;
+        background-color: brown;
+     }
+
+
+     /* genral */
+

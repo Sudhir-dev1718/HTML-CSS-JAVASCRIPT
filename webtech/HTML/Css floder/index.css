@@ -1,0 +1,68 @@
+
+/* using ID for styling */
+#demo
+{
+    color: blanchedalmond;
+    background: black;
+}
+#demo1
+{
+    color: rgb(183, 19, 49);
+    background: rgb(227, 227, 22);
+}
+#demo2
+{
+    color: rgb(19, 21, 22);
+    background: rgb(188, 51, 51);
+}
+#demo3
+{
+    color: rgb(43, 41, 39);
+    background: rgb(170, 192, 28);
+}
+
+
+/* using class we style multiple elements by using same class name */
+
+.demo
+{
+    color: crimson;
+    background: rgb(203, 200, 186);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* using tag name providing styling */
+h1
+{
+    text-align: center;
+    color: brown;
+}
+p
+{
+   text-align: center;
+   border: 2px dotted red;
+}
+h3
+{
+text-align: center;
+
+}
+
+
+/* groupping selector */
+
+h1,h2,h3,h4,h5,h6
+{
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: crimson;
+}
+
+/* universal selectot */
+*
+{
+    color: crimson;
+    background-color:skyblue;
+}

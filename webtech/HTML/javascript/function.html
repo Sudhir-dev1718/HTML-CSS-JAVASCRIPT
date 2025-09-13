@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>function</title>
+</head>
+<body>
+      <!-- NAMED FUNCTION -->
+
+    <script>
+// named function
+        // function kavs()
+        // {
+        //     console.log("hey sudhir")
+        // }
+        // kavs()
+
+
+
+        // function add(a,b)
+        // {
+        //     return a+b
+        // }
+        // console.log(add(100,200))
+
+         
+        // function sub(a,b)
+        // {
+        //     return a-b
+        // }
+        // let a=sub(200,100)
+        // console.log(a)
+
+
+
+        // Function expresstion
+
+    //    let M= function mom()
+    //     {
+    //        console.log("helloo mom"); 
+    //     }
+    //     M()
+
+
+        // anomisus function
+
+        // let A=function()
+        // {
+        //     console.log("myself sudhir")
+        // }
+        // A()
+
+
+        // nested function
+
+        // function parent()
+        // {
+        //     console.log("i am parent")
+
+        //     function child()
+        //     {
+        //         console.log("iam child")
+        //     }
+        //     child()
+        // }
+        // parent()
+
+
+
+        // IIFE
+
+//         (function dad()
+//         {
+// console.log("hi appa")
+//         })
+//         ()
+
+
+        // ARROW FUNCTION
+        // let a=()=>
+        // {
+        //     console.log("sudhir got place")
+        // }
+        // a()
+
+
+        //using single value    '1 unkown value'
+
+        // let add=(num)=> num+100
+        // console.log(add(55))   OR
+        // let x=add(20)
+        // console.log(x)
+
+
+        // using double value  '2 unknown value'
+        
+        // let sub=(a,b)=>
+        // {
+        //     return a-b;
+
+        // }
+        // console.log(sub(100,100))
+
+
+
+        //call back function
+        //call back function is the function in which 
+
+
+        function name1(a)
+        {
+            console.log("my name is")
+            a()
+        }
+
+
+       name1(function sudhir()
+    {
+        console.log("myself sudhir")
+    } ) 
+
+
+
+     function name2(c,n)
+        {
+            console.log("my name is")
+            c();
+            n();
+        }
+    name2(function sudhir()
+    {
+        console.log("myself sudhir")
+    },function abc()
+    {
+        console.log("myself virat")
+    }) 
+       
+
+
+    // HIIGHER ORDER FUNCTION
+    // HIGER order  function  is the function which accepts another functions parameter
+
+    function calculator(c)
+        {
+        return c+500
+    }
+
+    function bonus(a,b)
+    {
+       let res=a(b)
+       console.log(res)
+    }
+    bonus(calculator,400)
+        
+    </script>
+
+
+
+
+</body>
+</html>

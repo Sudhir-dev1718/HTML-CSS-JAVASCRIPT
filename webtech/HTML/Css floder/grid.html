@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid</title>
+
+    <style>
+        #parent
+        {
+            height: 200px;
+            width: 400px;
+            border: solid 2px black;
+
+
+            /* parent property */
+            display: grid;
+
+            /* grid-template-rows: 70px 70px; */
+
+            /* grid-template-columns: 70px 70px; */
+
+            grid-template: 80px 80px / 80px 80px;
+
+
+
+            /* grid-row-gap: 40px;
+            grid-column-gap: 40px;
+
+            grid-gap: 20px; */
+
+            /* align-items: start;
+            align-items: center;
+            align-items: end; */
+
+            /* align-content: start;
+            align-content: center;
+            align-content: end;
+             */
+
+             /* justify-items: start;
+             justify-items: end;
+             justify-items: center; */
+/* 
+             justify-content: start;
+             justify-content: center;
+             justify-content:end; */
+           
+
+
+            
+        }
+        
+          #demo1
+          {
+            background-color: rgb(209, 117, 136);
+
+            /* grid-row-start: 1;
+            grid-row-end: 3; */
+        
+            grid-column: 1/4;
+            girls
+          }
+
+          #demo2
+          {
+            background-color: rgb(136, 187, 188);
+            
+          }
+
+          #demo3
+          {
+            background-color: rgb(174, 205, 144);
+          }
+
+          #demo4
+          {
+            background-color: rgb(216, 178, 150);
+            grid-column: 2/3;
+          }
+
+        
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <div id="demo1">one</div>
+        <div id="demo2">two</div>
+        <div id="demo3">three</div>
+        <div id="demo4">four</div>
+    </div>
+</body>
+</html>

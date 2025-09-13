@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<script>
+    // ARRAY
+    // <!-- normal way arr merging -->
+
+    let arr=[1,2,3,4]
+    console.log(arr)
+
+    let arr1=[5,6,7,8,9]
+    console.log(arr1)
+
+    let arr2=[1,2,3,4,5,6,7,8,9]
+    console.log(arr2);
+
+    // using spread operator
+    let names1=["sudhir","vnio"]
+    console.log(names1)
+
+
+    let names2=[...names1,"kishore","kamalesh"]
+    console.log(names2)
+
+
+    let names3=[...names2,"ujj","shreyes"]
+    console.log(names3);
+
+
+    // object merging
+
+    // object merging NORMAL WAY
+
+    let obj={
+        name:"virat",
+        age:34
+    }
+    console.log(obj)
+
+    let obj1=
+    {
+        city:"delhi",
+        country:"india"
+    }
+    console.log(obj1)
+
+    let obj3={
+        name:"virat",
+        age:34,
+          city:"delhi",
+        country:"india"
+    }
+    console.log(obj3);
+
+    // SPREAD OPERATOR FOR OBJECT
+
+    let details={
+        name:"virat",
+        age:34
+    }
+    console.log(details)
+
+    
+    let details1=
+    {
+        ...details,
+        city:"delhi",
+        country:"india"
+    }
+    console.log(details1)
+
+</script>
+
+    
+</body>
+</html>

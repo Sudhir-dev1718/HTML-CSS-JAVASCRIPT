@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>storge</title>
+</head>
+<body>
+
+    <button id="btn1">click here for local storage</button>
+    <button id="btn2">click here for session storage</button>
+    
+    <script>
+
+        // local storage
+        let btn1=document.getElementById("btn1")
+        btn1.addEventListener("click",()=>
+            {
+                localStorage.setItem("food","sambar")
+                localStorage.getItem("food")
+                localStorage.removeItem("food")
+
+            })
+
+            // session storage 
+            let btn2=document.getElementById("btn2")
+        btn2.addEventListener("click",()=>
+            {
+                sessionStorage.setItem("food","sambar")
+                sessionStorage.getItem("food")
+            sessionStorage.removeItem("food")
+
+            })
+
+
+
+    </script>
+
+</body>
+</html>

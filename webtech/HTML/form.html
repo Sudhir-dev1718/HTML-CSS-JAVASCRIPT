@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <!-- action attribute is used to connect backend -->
+
+    
+    <form action="./action_using_form.html" target="_blank">
+        
+        <fieldset>
+
+
+            <legend>FORM</legend>
+
+        <label for="">Name:</label>
+        <input type="text" placeholder="Enter a Name" name="name" required size="30px">
+        <br><br>
+
+        <label for="">Age: </label>
+        <input type="number" step="2" placeholder="Enter age" name="age" min="18" max="35">
+        <br><br>
+
+        <label for="">Gmail:</label>
+        <input type="email" palceholder="enter gmail">
+        <br><br>
+
+        <label for="">Password:</label>
+       <input type="password" placeholder="enter password">
+        <br><br>
+
+
+        <label for="">Mobile:</label>
+        <input type="tel" placeholder="enter mobile" pattern="{0-9} [10]" >
+        <br><br>
+
+        
+        <label for="">dress code:</label>
+        <input type="color">
+        <br><br>
+        
+        <label for="">Range:</label>
+        <input type="range" >
+        <br><br>
+        
+        <label for="">Gender:</label>
+        <input type="radio" name="a">Male
+        <input type="radio" name="a">Female
+        <br><br> 
+
+        <label for="">progemming language</label>
+        <input type="checkbox">Java
+        <input type="checkbox">HTML/CSS
+        <input type="checkbox">JavaScrit
+        <input type="checkbox">SQL
+        <input type="checkbox">Python
+        <br><br>
+        
+        <label for="">Date:</label>
+        <input type="date">
+        <br><br>
+        
+        <label for="">Time:</label>
+        <input type="time">
+        <br><br>
+        
+        <label for="">week:</label>
+        <input type="week">
+        <br><br>
+        
+        <label for="">Month</label>
+        <input type="month">
+        <br><br>
+        
+        <label for="">search:</label>
+        <input type="search">
+        <br><br>
+        
+        <label for="">URL:</label>
+        <input type="url">
+        <br><br>
+        
+        <label for="">select file:</label>
+        <input type="file">
+        <br><br>
+        
+        <label for="">Local-time:</label>
+        <input type="datetime-local">
+        <br><br>
+
+        <label for="">Address:</label>
+        <textarea name="" id="" cols="6" rows="4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum debitis ipsa esse mollitia vel explicabo placeat, voluptatum minima molestiae! Molestiae?</textarea>
+        <br><br>
+
+        <!-- 196 contries  -->
+        
+        <label for="">Country:</label>
+        <select name="" id="">  
+            <option value="" hidden >select</option> 
+        <option value="">India</option>
+        <option value="">USA</option>
+        <option value="">Japan</option>
+        <option value="">UAE</option>
+        <option value="">China</option>
+           </select>
+           <br><br>
+        
+        <input type="reset">
+        
+    
+        <input type="button" value="button">
+        
+    
+        <input type="submit">
+        <br><br>
+    </fieldset>
+    </form>
+</body>
+</html>

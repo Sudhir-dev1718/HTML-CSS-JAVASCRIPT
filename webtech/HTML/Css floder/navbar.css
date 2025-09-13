@@ -1,0 +1,49 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#parent
+{
+    height: 80px;
+    width: 1660px;
+    /* border: 2px black solid; */
+      background-color: rgb(161, 197, 198);
+      border-radius: 20px;
+      box-shadow: 10px 10px 20px 10px rgb(132, 156, 145)
+      
+
+}
+
+#parent>ul
+{
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    position: relative;
+    top: 30px;
+}
+
+#parent>ul>li{
+    color: crimson;
+   
+}
+
+#parent>ul>li:hover
+{
+    color: azure;
+     transform: scale(1.9);
+}
+
+a
+{
+    color: crimson;
+    text-decoration: none;
+}
+a:hover
+{
+    color: aliceblue;
+    transform: scale(1.9);
+}

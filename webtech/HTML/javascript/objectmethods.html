@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- framework
+    combinamtion of multiple libaries
+
+    libary
+    combination of files and modules -->
+
+
+    <script>
+        // creating an object by using object constructor way/....
+           
+        let obj=new Object()
+        obj.name="sudhir"
+        obj.age=22
+        obj.city="erode"
+        console.log(obj)
+
+        // creating an object by using object literal way
+
+            let obj1={
+                name:"virat",
+                age:30,
+                city:"delhi"
+            }
+            console.log(obj1)
+
+        // INODER to GET a single value from the object we have to go for dot notation W.R.T key
+          console.log(obj1)
+          console.log(obj1.name)
+
+        // INORDER to ADD single value inside the object we have to go for dont notation W.R.T keys
+        obj1.country="india"
+        console.log(obj1)
+        // INODER to remove the entire entity from the object we have go for DELETE METHOD
+              delete obj1.name
+              console.log(obj1);
+
+
+
+
+              let obj2={
+                name:"sudhir",
+                age:21,
+                city:"erode"
+
+              }
+              console.log(obj2)
+            //   KEYS... it will return array  of keys alone from the object
+              console.log(Object.keys(obj2))
+
+            //   VALUES... it will return array of values aloine from the  object
+            console.log(Object.values(obj2))
+
+
+            // ENTRIES... it will return bith keys and values in the form of array
+
+
+            console.log(Object.entries(obj2))
+            console.log(obj2);
+
+
+            obj2.food="sambar rice"
+            console.log(obj2)
+            obj2.drink="pepsi"
+            console.log(obj2)
+
+
+            // seal .. it used to update the existing values butwe we cannot modify the object
+
+            // console.log(Object.seal(obj2));
+
+            obj2.sweet="laddu"
+            console.log(obj2)
+
+
+            obj2.name="vino"
+            console.log(obj2)
+
+
+
+
+            // ISSEALED... it will check whether the object is sealed or not... if it is sealed t  eill return true or else flase
+
+            console.log(Object.isSealed(obj2))
+
+
+            // FREEZE... in freeze we can not update the existing values as well as we cannot modify the object also
+
+            console.log(obj2)
+
+            console.log(Object.freeze(obj))
+
+            obj.game="cricket"
+            console.log(obj)
+
+            obj.name="mades"
+            console.log(obj)
+
+
+
+
+            // ISFROZEN.. it willwhether the object is freezed or not.. if is freezed it returns true or else flase
+
+            console.log(Object.isFrozen(obj));
+
+
+    </script>
+</body>
+</html>

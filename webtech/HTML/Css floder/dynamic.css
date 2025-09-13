@@ -1,0 +1,52 @@
+/* unvisited */
+a:link
+{
+    color: rgb(239, 216, 9);
+}
+
+/* visited */
+a:visited
+{
+    color: rgb(124, 255, 80);
+}
+
+/* active */
+
+a:active
+{
+    color: red;
+}
+
+/* focus */
+input:focus
+{
+    height: 100px;
+    background-color: crimson;
+    color: black;
+}
+
+/* checked */
+
+input:checked
+{
+    height: 60px;
+    width: 60px;
+    accent-color: rgb(138, 47, 47);
+}
+
+/* checked  inorder to provide styling sepratly */
+
+[type="radio"]:checked
+{
+    height: 100px;
+    width: 70px;
+    accent-color: #246624;
+}
+
+/* hover */
+p:hover
+{
+    color: black;
+    background-color: crimson;
+    
+}

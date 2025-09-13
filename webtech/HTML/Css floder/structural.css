@@ -1,0 +1,33 @@
+/* using first child */
+div > h1:first-child
+{
+    color:crimson;
+    background-color: yellow;
+}
+
+
+/* using last child */
+
+div > h1:last-child
+{
+    color: black;
+    background-color: aquamarine;
+}
+
+/* using nth child */
+
+div > h2:nth-child(odd)  /* or even or number */
+{
+    border: 2px solid red;
+}
+
+/* first of type */
+div>p:first-of-type
+{
+    border: 2px dotted green;
+}
+
+/* last of type */
+div>p:last-of-type{
+    border: 5px dotted crimson;
+}

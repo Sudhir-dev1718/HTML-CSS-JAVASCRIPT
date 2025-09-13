@@ -1,0 +1,61 @@
+
+/* font size */
+p
+{
+    font-size: 20px;
+    font-size: small;
+    font-size: large;
+    font-size: x-large;
+}
+
+
+
+/* font-weigth */
+#demo
+{
+    font-weight: normal;
+    font-weight: 900;
+    font-weight: lighter;
+    font-weight: bolder;
+  
+}
+
+
+/* font-style */
+#demo1
+{
+
+    font-style: italic;
+    font-style:oblique;
+
+}
+
+
+/* font-variat */
+#demo2
+{
+
+    font-variant: normal;
+    font-variant:small-caps;
+}
+
+
+
+/* font-family googe fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+#demo3
+{
+
+  font-family: "Dancing Script", cursive;
+}
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Mono&display=swap');
+
+#demo4
+{
+     font-family: "Libertinus Mono", monospace;
+}

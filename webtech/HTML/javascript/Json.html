@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <script>
+        // json.parse()  It will convert the json obj to normal obj
+
+        let json_obj=`{
+            "name":"sudhir",
+            "age":22,
+            "city":"erode"
+        }`
+        console.log(json_obj)
+
+        let a=JSON.parse(json_obj)
+        console.log(a)
+
+        // json.stringify()  It will co+nvert the normal obj to json obj
+          let normal_obj={
+            name:"sudhir",
+            age:22,
+            city:"erode"
+        }
+        console.log(normal_obj)
+
+        let b=JSON.stringify(normal_obj)
+        console.log(b)
+     </script>
+</body>
+</html>

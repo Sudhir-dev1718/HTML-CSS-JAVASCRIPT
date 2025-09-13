@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom</title>
+</head>
+<body>
+
+    <div id="parent">
+     <h1 id="demo">virat</h1>
+    <p id="a">messi</p>
+    <h2 class="cls">abde</h2>
+    <h1 id="last">ronal</h1>
+    <p class="cls">styen</p>
+    </div>
+
+    <script>
+
+        // document.getelementbyid
+        let a=document.getElementById("demo");
+        console.log(a)
+
+        // document.getelementbyclassname
+
+        let b=document.getElementsByClassName("cls")
+        console.log(b)
+
+        // document.getelementbytagname
+
+        let c=document.getElementsByTagName("h1")
+        console.log(c)
+
+        // document.queryseletor
+
+        let d=document.querySelector("p")
+        console.log(d)
+
+         // document.queryseletorAll
+
+        let e=document.querySelectorAll("p")
+        console.log(e)
+
+
+        // in dom we have different dom properties
+
+        // document.head
+        // document.title
+        // document.body
+
+
+         // document.head
+         console.log(document.head)
+         // document.body
+         console.log(document.body)
+         // document.title
+         console.log(document.title)
+
+        
+
+        //  manupulating properties in js
+        // 1) creating the element
+        // 2) adding element in dom
+        //  3) removeing element
+
+
+
+         // 1) creating the element
+
+         let m=document.createElement("h1")
+         console.log(m)
+
+        // adding content inside the content inside h1
+        // using innerText
+
+        m.innerText="Sudhir"
+        console.log(m)
+
+
+        let n=document.createElement("p")
+         console.log(n)
+
+         n.innerText="vaagai"
+        console.log(n)
+
+
+        // 2) adding the element in DOM
+        // using (appendchild) we just add the element in DOM
+
+        let parent=document.getElementById("parent");
+        parent.appendChild(m)
+        console.log(parent);
+
+        parent.appendChild(n);
+        console.log(parent);
+
+
+        // 3) removing the element
+        // using remove() method using id
+
+        let last=document.getElementById("last")
+        last.remove()
+        console.log(last)
+
+
+
+        // STYLing in js
+
+        document.body.style.color="red"
+        document.body.style.backgroundColor="yellow"
+        document.body.style.textAlign="center"
+
+        a.style.color="black"
+        a.style.backgroundColor="white"
+
+        // difference between INNERTEXT and INNERHTML
+
+        // innertext
+        console.log(parent.innerText)
+        // innerhtml
+        console.log(parent.innerHTML)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

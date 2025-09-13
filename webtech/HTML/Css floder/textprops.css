@@ -1,0 +1,55 @@
+/* text-color */
+h1{
+    color:crimson;
+
+}
+
+/* text-align */
+h2
+{
+    text-align: center;
+}
+
+
+/* text-transform */
+
+h3{
+    text-transform:uppercase;
+    text-transform:lowercase;
+    text-transform: capitalize;
+}
+
+/* text-decoration */
+#demo
+{
+    color: black;
+    text-decoration: underline;
+    text-decoration: overline;
+    text-decoration: line-through;
+}
+
+
+/* text-shadow */
+
+p
+{
+ text-shadow: -2px 9px 2px green;   
+}
+
+/* text-indent */
+
+#cls
+{
+    text-indent: 100px;
+}
+
+/* letter-spaceing */
+#demo1
+{
+    letter-spacing: 20px;
+}
+
+/* word-property */
+div{
+    word-spacing: 30px;
+}
